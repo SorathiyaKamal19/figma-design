@@ -4,7 +4,7 @@
 
 | Resource | URL |
 |---|---|
-| **GitHub Repository** | `https://github.com/YOUR_USERNAME/core-people-dashboard` |
+| **GitHub Repository** | `https://github.com/SorathiyaKamal19/figma-design` |
 | **Live Demo (Vercel)** | `https://core-people-dashboard.vercel.app` |
 
 > ⚠️ Replace the above with your actual GitHub and Vercel URLs after deployment.

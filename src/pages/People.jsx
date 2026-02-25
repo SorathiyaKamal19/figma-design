@@ -5,7 +5,7 @@ import Searchbar from "../components/Searchbar";
 import EmployeeCard from "../components/EmployeeCard";
 import PaginationBar from "../components/PaginationBar";
 import employees from "../pages/Employee";
-import "../PeopleDashboard.css";
+import "/src/peopledashboard.css";
 
 export default function People() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
